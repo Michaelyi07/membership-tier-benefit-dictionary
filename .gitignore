@@ -2,3 +2,6 @@ delivery_brief.md
 .pytest_cache/
 .venv/
 __pycache__/
+evidence/submit_2399.py
+evidence/solution_text.txt
+precheck_bak/
