@@ -1,0 +1,4 @@
+delivery_brief.md
+.pytest_cache/
+.venv/
+__pycache__/
